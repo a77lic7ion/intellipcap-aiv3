@@ -1,4 +1,4 @@
-# IntelliPCAP.AI v2 - Advanced Network Packet Analysis
+# IntelliPCAP.AI v3 - Advanced Network Packet Analysis
 
 A sophisticated web-based network packet analysis tool with AI-powered insights and real-time visualization capabilities.
 
